@@ -22,12 +22,12 @@ Enmesh brings clarity to sprawling 3D print libraries across local drives, NAS s
 
 ## The Enmesh Suite
 
-| Project | Role | Status |
-| :--- | :--- | :--- |
-| **[Enmesh Hub](https://github.com/enmesh-app/enmesh)** | Self-hosted 3D parts library, in-place archive browser, Three.js viewer, Virtual Model Sets, and Rights & Licensor tracking | **Milestone 1 Live** |
-| **Enmesh Capture** | Browser extension for saving models, creator attributions, and Patreon/Tribes packs straight into your library | In Progress |
-| **Enmesh Studio** | Companion conversational CAD & slicing workbench that pushes model revisions and sliced plates back to Enmesh Hub | Companion App |
-| **Printbuddy** *(Featured Partner)* | Bidirectional printer fleet integration for byte-verified G-code push, queue deep-links, and print-history sync | Featured Integration |
+| | Project | Role | Status |
+| :---: | :--- | :--- | :--- |
+| <img src="./assets/enmesh-hub.svg" alt="Enmesh Hub" width="28" height="28" /> | **[Enmesh Hub](https://github.com/enmesh-app/enmesh)** | Self-hosted 3D parts library, in-place archive browser, Three.js viewer, Virtual Model Sets, and Rights & Licensor tracking | **Milestone 1 Live** |
+| <img src="./assets/enmesh-capture.svg" alt="Enmesh Capture" width="28" height="28" /> | **Enmesh Capture** | Browser extension for saving models, creator attributions, and Patreon/Tribes packs straight into your library | In Progress |
+| <img src="./assets/enmesh-studio.svg" alt="Enmesh Studio" width="28" height="28" /> | **Enmesh Studio** | Companion conversational CAD & slicing workbench that pushes model revisions and sliced plates back to Enmesh Hub | Companion App |
+| — | **Printbuddy** *(Featured Partner)* | Bidirectional printer fleet integration for byte-verified G-code push, queue deep-links, and print-history sync | Featured Integration |
 
 ---
 
