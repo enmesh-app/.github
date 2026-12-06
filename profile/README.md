@@ -4,7 +4,9 @@
 
 Your entire 3D printing workshop, self-hosted.
 
-[Website](https://enmesh.app) · [Documentation](https://enmesh.app/docs/) · [Roadmap](https://github.com/orgs/enmesh-app/projects/1).
+- Website: [enmesh.app](https://enmesh.app)
+- Documentation: [enmesh.app/docs](https://enmesh.app/docs/)
+- Roadmap: [Enmesh Suite Roadmap](https://github.com/orgs/enmesh-app/projects/1)
 
 ![Enmesh Hub catalog.](./assets/catalog.png)
 
