@@ -1,0 +1,52 @@
+name: Docs Lint
+
+on:
+  workflow_call:
+    inputs:
+      mode:
+        description: "STE lint mode (descriptive or procedural)"
+        required: false
+        type: string
+        default: "descriptive"
+      exclude:
+        description: "Comma-separated relative path globs to skip"
+        required: false
+        type: string
+        default: ""
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: Simple English
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout target repository
+        uses: actions/checkout@v4
+        with:
+          path: target
+          persist-credentials: false
+
+      - name: Checkout shared docs linter
+        uses: actions/checkout@v4
+        with:
+          repository: enmesh-app/.github
+          ref: ${{ github.repository == 'enmesh-app/.github' && github.sha || 'main' }}
+          path: tools
+          sparse-checkout: |
+            scripts/docs-lint
+          persist-credentials: false
+
+      - name: Run Simple English lint
+        env:
+          LINT_MODE: ${{ inputs.mode || 'descriptive' }}
+          LINT_EXCLUDE: ${{ inputs.exclude || '' }}
+        run: |
+          python3 tools/scripts/docs-lint/check_docs.py target \
+            --mode "$LINT_MODE" \
+            --exclude "$LINT_EXCLUDE"
