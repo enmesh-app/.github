@@ -35,3 +35,10 @@ For code changes, read the instructions in the target repository.
 - [Hub and Capture instructions](https://github.com/enmesh-app/enmesh/blob/main/AGENTS.md) · [Source map](https://github.com/enmesh-app/enmesh#for-agents-and-contributors) · [Issues](https://github.com/enmesh-app/enmesh/issues)
 - [Studio instructions](https://github.com/enmesh-app/enmesh-studio/blob/main/AGENTS.md) · [Source map](https://github.com/enmesh-app/enmesh-studio#for-agents-and-contributors) · [Issues](https://github.com/enmesh-app/enmesh-studio/issues)
 - [Connect an MCP client](https://enmesh.app/docs/suite/#connect-an-mcp-client) · [Search Hub](https://enmesh.app/docs/integrations/#5-enmesh-hub-mcp-tools) · [Build or inspect a part in Studio](https://enmesh.app/docs/studio/cad-worker/#use-an-external-mcp-client)
+
+## Trademarks and independence
+
+All third-party trademarks, registered trademarks, service marks, and logos are the property of their respective owners.
+Enmesh uses these marks solely to identify products and services or describe compatibility.
+Enmesh is an independent project.
+The owners of these marks do not sponsor, endorse, or certify Enmesh and have no affiliation with the project.
