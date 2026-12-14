@@ -1,40 +1,34 @@
-![Enmesh](https://enmesh.app/favicon.svg)
+<img src="./assets/enmesh-logo-512.png" width="58" height="58" alt="Enmesh" />
 
 # Enmesh
 
-Your entire 3D printing workshop, self-hosted.
+Enmesh is a self-hosted suite for 3D printing.
+Keep a model with its source, design revisions, and print history.
+When you return to a build, see which parts you finished and what to do next.
 
-- Website: [enmesh.app](https://enmesh.app)
-- Documentation: [enmesh.app/docs](https://enmesh.app/docs/)
-- Roadmap: [Enmesh Suite Roadmap](https://github.com/orgs/enmesh-app/projects/1)
+[Website](https://enmesh.app/) · [Documentation](https://enmesh.app/docs/) · [Roadmap](https://enmesh.app/docs/roadmap/)
 
-![Enmesh Hub catalog.](./assets/catalog.png)
+![Hub catalog with a model pack and a multi-plate project](./assets/catalog.png)
 
-Enmesh connects three focused open-source tools over open HTTP APIs for makers, print studios, and homelabbers.
+## Choose a starting point
 
-## The Enmesh Suite
+| Tool | What you can do | Get started |
+| --- | --- | --- |
+| [Hub](https://github.com/enmesh-app/enmesh) | Search folders and archives, compare models, and plan print batches. | [Set up a library](https://enmesh.app/docs/getting-started/) |
+| [Capture](https://github.com/enmesh-app/enmesh/tree/main/apps/extension) | Save downloads, creator details, and project instructions from your browser to Hub. | [Install the extension](https://enmesh.app/docs/capture/) |
+| [Studio](https://github.com/enmesh-app/enmesh-studio) | Sketch a part, adjust its dimensions, and inspect an assembly before slicing. | [Start a design](https://enmesh.app/docs/studio/) |
 
-| | Project | Role | Status |
-| :---: | :--- | :--- | :--- |
-| <img src="./assets/enmesh-studio.svg" alt="Enmesh Studio" width="28" height="28" /> | [Enmesh Studio](https://github.com/enmesh-app/enmesh-studio) | Conversational FreeCAD and OrcaSlicer workbench pushing CAD revisions and G-code to Enmesh Hub | Active |
-| <img src="./assets/enmesh-hub.svg" alt="Enmesh Hub" width="28" height="28" /> | [Enmesh Hub](https://github.com/enmesh-app/enmesh) | Self-hosted 3D parts library, in-place archive browser, Three.js viewer, and rights tracking | Milestone 1 Live |
-| <img src="./assets/enmesh-capture.svg" alt="Enmesh Capture" width="28" height="28" /> | [Enmesh Capture](https://enmesh.app/docs/capture/) | Browser extension saving models, attributions, and Patreon or Tribes packs into your library | Scaffolded (Milestone 3) |
+Hub and Studio work independently. Capture saves to a Hub workspace.
+You can design parts, search your library, and plan prints without an AI service.
 
-Enmesh also connects with external slicers (OrcaSlicer, Bambu Studio, PrusaSlicer, Cura) and workshop tools (Printbuddy, Spoolman) over URI schemes and open HTTP APIs.
+## From a model to a finished build
 
-## Highlights
+[Create a build guide](https://enmesh.app/docs/capture/#plan-a-build) for a project with several part options.
+Record your measurements, chosen revisions, and hardware list.
+Each build keeps its own decisions and progress.
 
-- Write plain-English part descriptions in Enmesh Studio, edit revisions in FreeCAD Desktop, and create OrcaSlicer G-code with review reports.
-- Index local drives, NAS shares, and S3 or R2 buckets in Enmesh Hub without moving folders or adding sidecar files.
-- Preview ZIP model packs via automatic 2x2 3D contact sheets and inspect single meshes in Three.js without extracting archives.
-- Inspect multi-plate 3MFs with filament color swatches, millimeter dimensions, and one-click desktop slicer handoffs.
-- Track rights holders separately from license terms (`Owned`, `Commercial License Held`, `Personal Use Only`, `Third-Party Exclusive`, `Unverified`).
+![Hub 3MF preview.](./assets/viewer-3mf.png)
 
-![Enmesh 3D viewer and 3MF metadata.](./assets/viewer-3mf.png)
-
-## Get Started
-
-- Explore Enmesh Hub: [enmesh-app/enmesh](https://github.com/enmesh-app/enmesh)
-- Explore Enmesh Studio: [enmesh-app/enmesh-studio](https://github.com/enmesh-app/enmesh-studio)
-- Read suite documentation: [enmesh.app/docs](https://enmesh.app/docs/)
-- Track live issues: [Enmesh Suite Roadmap](https://github.com/orgs/enmesh-app/projects/1)
+[Prepare a 3MF for your slicer](https://enmesh.app/docs/print-queue/#move-a-3mf-project-between-slicers) and compare the plate layout with the original.
+After printing, record how many parts you can use.
+[Resume the build](https://enmesh.app/docs/capture/#resume-a-build) to review unfinished work and plan the next batch.
