@@ -15,9 +15,9 @@ When you return to a build, see what printed, what needs review, and what to do 
 | :--- | :--- | :--- |
 | [<img src="./assets/enmesh-hub.svg" width="38" alt="">](https://github.com/enmesh-app/enmesh) [Hub](https://github.com/enmesh-app/enmesh) | Search a folder of models and queue a plate. | [Run Hub](https://enmesh.app/docs/getting-started/) |
 | [<img src="./assets/enmesh-capture.svg" width="38" alt="">](https://github.com/enmesh-app/enmesh/tree/main/apps/extension) [Capture](https://github.com/enmesh-app/enmesh/tree/main/apps/extension) | Save a model and its instructions from your browser. | [Install Capture](https://enmesh.app/docs/capture/) |
-| [<img src="./assets/enmesh-studio.svg" width="38" alt="">](https://github.com/enmesh-app/enmesh-studio) [Studio](https://github.com/enmesh-app/enmesh-studio) | Sketch a mounting plate and move the holes to fit your hardware. | [Download Studio](https://github.com/enmesh-app/enmesh-studio/releases) |
+| [<img src="./assets/enmesh-studio.svg" width="38" alt="">](https://github.com/enmesh-app/enmesh-studio) [Studio](https://github.com/enmesh-app/enmesh-studio) | Sketch a mounting plate and move the holes to fit your hardware. | [Run Studio](https://enmesh.app/docs/studio/) |
 
-Hub and Studio run independently. Capture saves to Hub. All three work without AI.
+Run Hub and Studio independently on your server. Open each tool in your browser. Capture saves to Hub. All three work without AI.
 
 ## Try the gear
 
